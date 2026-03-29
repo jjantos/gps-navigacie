@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <title>GPS-navigacie.sk – Výpredaj posledných kusov</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: system-ui, sans-serif;
+            background: #f5f5f5;
+            color: #222;
+        }
+
+        .page {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 24px 16px 40px;
+        }
+
+        header {
+            background: #fff;
+            padding: 24px;
+            border-radius: 12px;
+            border: 1px solid #e5e5e5;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+            margin-bottom: 24px;
+        }
+
+        header h1 {
+            margin: 0 0 8px;
+            font-size: 28px;
+            text-transform: uppercase;
+        }
+
+        header h2 {
+            margin: 0 0 12px;
+            font-size: 18px;
+            color: #444;
+        }
+
+        .notice {
+            margin-top: 12px;
+            padding: 10px 12px;
+            border-radius: 8px;
+            background: #fff8e1;
+            border: 1px solid #ffe082;
+            font-size: 14px;
+            color: #6a4f00;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 16px;
+        }
+
+        .product img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background: #f3f3f3;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+        .product-image-placeholder {
+            width: 100%;
+            height: 180px;
+            border-radius: 8px;
+            background: #f3f3f3;
+            border: 1px dashed #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            color: #888;
+            text-align: center;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        .product h3 {
+            margin: 0 0 6px;
+            font-size: 16px;
+        }
+
+        .code, .ean, .stock {
+            margin: 0;
+            font-size: 13px;
+            color: #555;
+        }
+
+        .stock {
+            color: #2e7d32;
+            font-weight: 600;
+            margin-top: 4px;
+        }
+
+        .price-old {
+            margin: 8px 0 0;
+            font-size: 13px;
+            color: #999;
+            text-decoration: line-through;
+        }
+
+        .price-new {
+            margin: 0;
+            font-size: 20px;
+            font-weight: 700;
+            color: #c62828;
+        }
+
+        .btn {
+            display: block;
+            margin-top: 12px;
+            padding: 10px;
+            background: #1976d2;
+            color: #fff;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        .btn:hover {
+            background: #0d47a1;
+        }
+
+        .contact-section {
+            background: #fff;
+            padding: 18px;
+            border-radius: 12px;
+            border: 1px solid #e5e5e5;
+            margin-top: 32px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 13px;
+            color: #777;
+            margin-top: 20px;
+        }
+
+@media (max-width: 600px) {
+    .product img {
+        height: 150px;
+    }
+}
+    </style>
+</head>
+<body>
+<div class="page">
+
+    <header>
+        <h1>GPS‑navigacie.sk končí</h1>
+        <h2>Výpredaj posledných kusov – doprava zdarma</h2>
+        <p>Po rokoch predaja GPS produktov ukončujeme činnosť nášho e‑shopu. Všetky produkty nižšie sú skladom.</p>
+        <div class="notice">Doprava je zdarma na všetky objednávky. Platba dobierkou. Objednávky prijímame telefonicky alebo cez email.
+Predaj prebieha v režime dopredaja pri ukončení podnikania. Na tovar sa nevzťahuje zákonná 24‑mesačná záruka. 
+Tovar je nový, nepoužitý a predávaný za výpredajové ceny. Sme platitelia DPH. </div>
+    </header>
+
+    <section class="products-grid">
+
+        <!-- Produkt 1 -->
+        <article class="product">
+            <img src="img/Držiak do auta prísavkový (aktívny) - nüvi 2789, dezl 760, dezl 770, Camper 760.jpg" alt="Názov produktu">
+            <h3>Držiak do auta prísavkový (aktívny) - nüvi 2789, dezl 760, dezl 770, Camper 760</h3>
+            <p class="code">Kód: 010-11932-00</p>
+            <p class="ean">EAN: 753759995034</p>
+            <p class="stock">Skladom: 1 ks</p>
+            <p class="price-old">35 €</p>
+            <p class="price-new">24,90 €</p>
+            <a class="btn" href="mailto:obchod@gps-navigacie.sk?subject=Objednávka - Držiak do auta&body=Dobrý deň,%0A%0AChcem objednať: Držiak do auta prísavkový.%0A%0AMeno:%0AAdresa:%0ATelefón:%0A">Objednať</a>
+        </article>
+
+        <!-- Produkt 2 -->
+        <article class="product">
+            <img src="img/Edge 830 MTB Bundle.jpg" alt="Názov produktu">
+            <h3>Garmin Edge 830 MTB Bundle</h3>
+            <p class="code">Kód: 010-02061-21</p>
+            <p class="ean">EAN: 753759207335</p>
+            <p class="stock">Skladom: 1 ks</p>
+            <p class="price-old">549 €</p>
+            <p class="price-new">449 €</p>
+            <a class="btn" href="mailto:obchod@gps-navigacie.sk?subject=Objednávka - Garmin Edge 830 MTB Bundle&body=Dobrý deň,%0A%0AChcem objednať: Garmin Edge 830 MTB Bundle.%0A%0AMeno:%0AAdresa:%0ATelefón:%0A">Objednať</a>
+        </article>
+
+        <!-- Produkt 3 -->
+        <article class="product">
+            <img src="img/Garmin Striker 7cv.jpg" alt="Názov produktu">
+            <h3>Garmin Striker 7cv</h3>
+            <p class="code">Kód: 010-01553-01</p>
+            <p class="ean">EAN: 753759147129</p>
+            <p class="stock">Skladom: 1 ks</p>
+            <p class="price-old">349 €</p>
+            <p class="price-new">259 €</p>
+            <a class="btn" href="mailto:obchod@gps-navigacie.sk?subject=Objednávka - Garmin Striker 7cv&body=Dobrý deň,%0A%0AChcem objednať: Garmin Striker 7cv.%0A%0AMeno:%0AAdresa:%0ATelefón:%0A">Objednať</a>
+        </article>
+
+        <!-- Produkt 4 -->
+        <article class="product">
+            <img src="img/LOWRANCE Hook Reveal 9 Tripleshot ROW.jpg" alt="Názov produktu">
+            <h3>LOWRANCE Hook Reveal 9 Tripleshot ROW</h3>
+            <p class="code">Kód: 456 468</p>
+            <p class="ean">EAN: –</p>
+            <p class="stock">Skladom: 1 ks</p>
+            <p class="price-old">799 €</p>
+            <p class="price-new">499 €</p>
+            <a class="btn" href="mailto:obchod@gps-navigacie.sk?subject=Objednávka - Lowrance Hook Reveal 9&body=Dobrý deň,%0A%0AChcem objednať: LOWRANCE Hook Reveal 9 Tripleshot.%0A%0AMeno:%0AAdresa:%0ATelefón:%0A">Objednať</a>
+        </article>
+
+        <!-- Produkt 5 -->
+        <article class="product">
+            <img src="img/Dogtrace DOG GPS X20 - Oranžový.jpg" alt="Názov produktu">
+            <h3>Dogtrace DOG GPS X20 – oranžový</h3>
+            <p class="code">Kód: Dog X20 O</p>
+            <p class="ean">EAN: 8595221009748</p>
+            <p class="stock">Skladom: 1 ks</p>
+            <p class="price-old">399 €</p>
+            <p class="price-new">299 €</p>
+            <a class="btn" href="mailto:obchod@gps-navigacie.sk?subject=Objednávka - Dogtrace X20&body=Dobrý deň,%0A%0AChcem objednať: Dogtrace DOG GPS X20.%0A%0AMeno:%0AAdresa:%0ATelefón:%0A">Objednať</a>
+        </article>
+
+
+    </section>
+
+    <section class="contact-section">
+        <h2>Kontakt</h2>
+        <p><strong>GPS‑navigacie.sk s.r.o.</strong></p>
+        <p>Gessayova 2494/33, 851 03 Bratislava</p>
+        <p>IČO: 47418184 • DIČ: 2023866801 • IČ DPH: SK2023866801</p>
+        <p>Telefón: 0948 231 826</p>
+        <p>E‑mail: obchod@gps-navigacie.sk</p>
+    </section>
+
+    <footer>
+        Ďakujeme za dôveru od roku 2013. Tento web slúži na dopredaj posledných skladových zásob.
+    </footer>
+
+</div>
+</body>
+</html>
